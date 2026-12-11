@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サイドFIRE・資産寿命シミュレーター（4%ルール）｜NISA資産設計ラボ</title>
+  <meta name="description" content="目標生活費・現在資産・毎月積立額・サイド収入から必要資産と達成年数、4%ルール取り崩し後の資産寿命をグラフで計算。">
+  <link rel="canonical" href="https://japan-dividend-lab.github.io/sim/fire-simulator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NISA資産設計ラボ">
+  <meta property="og:title" content="サイドFIRE・資産寿命シミュレーター（4%ルール）｜NISA資産設計ラボ">
+  <meta property="og:description" content="目標生活費・現在資産・毎月積立額・サイド収入から必要資産と達成年数、4%ルール取り崩し後の資産寿命をグラフで計算。">
+  <meta property="og:url" content="https://japan-dividend-lab.github.io/sim/fire-simulator.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="assets/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5496197081816673" crossorigin="anonymous"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "サイドFIRE・資産寿命シミュレーター（4%ルール）｜NISA資産設計ラボ", "description": "目標生活費・現在資産・毎月積立額・サイド収入から必要資産と達成年数、4%ルール取り崩し後の資産寿命をグラフで計算。", "url": "https://japan-dividend-lab.github.io/sim/fire-simulator.html", "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "NISA資産設計ラボ 編集部"}}</script>
+  <script src="https://statics.8me.jp/a8link/a8linkmgr.js"></script>
+<script>
+a8linkmgr({
+  "config_id": "XxWwCrKxPvkNCCYGdCaD"
+});
+</script>
+<style id="mobile-opt-v1">
+/* === Mobile-First Responsive Optimization (All 4 Sites / 76 Pages) === */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+img, svg, canvas, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+.table-wrap, .table-scroll, .comparison-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+input[type="range"] {
+  min-height: 36px;
+  touch-action: pan-y;
+}
+.portal-hub-bar {
+  margin: 28px auto 16px;
+  padding: 14px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  max-width: 1120px;
+}
+.portal-hub-bar__title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+  margin: 0 0 10px;
+}
+.portal-hub-bar__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.portal-hub-bar__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 13px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f2a4a;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.portal-hub-bar__links a:hover {
+  background: #eff6ff;
+  border-color: #2563eb;
+}
+
+@media (max-width: 640px) {
+  input[type="text"], input[type="number"], input[type="email"], input[type="search"], select, textarea {
+    font-size: 16px !important;
+    min-height: 44px;
+  }
+  .container, .wrap, main, section {
+    padding-left: max(12px, env(safe-area-inset-left)) !important;
+    padding-right: max(12px, env(safe-area-inset-right)) !important;
+  }
+  header .header-inner, header .nav-wrap, .site-header .container {
+    gap: 8px !important;
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+  }
+  header nav, .site-nav, .nav-links {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    gap: 6px;
+    max-width: 100%;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+  header nav::-webkit-scrollbar, .site-nav::-webkit-scrollbar {
+    display: none;
+  }
+  header nav a, .site-nav a, .nav-links a {
+    white-space: nowrap;
+    min-height: 38px;
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px !important;
+    font-size: 13px !important;
+  }
+  h1, .hero h1 {
+    font-size: clamp(20px, 5.6vw, 26px) !important;
+    line-height: 1.35 !important;
+    word-break: break-word;
+  }
+  h2 {
+    font-size: clamp(17px, 4.8vw, 21px) !important;
+    line-height: 1.4 !important;
+  }
+  .grid, .cards, .card-grid, .aff-grid, .affiliate-grid, .sim-grid, .tool-grid, .kpi-grid, .stats-grid, .broker-grid {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+  .summary-cards, .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  .cta-btn, .btn-cta, .btn-primary, .aff-btn, a.btn, button.btn {
+    width: 100%;
+    min-height: 46px;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 15px !important;
+    padding: 12px 16px !important;
+  }
+  table {
+    font-size: 13px !important;
+  }
+  th, td {
+    padding: 8px 10px !important;
+    white-space: nowrap;
+  }
+  .table-wrap::before, .table-scroll::before {
+    content: "← 横にスクロールできます →";
+    display: block;
+    font-size: 11px;
+    color: #64748b;
+    margin-bottom: 4px;
+    text-align: right;
+  }
+  .card, .panel, .sim-box, .result-box, .aff-card {
+    padding: 14px !important;
+    border-radius: 10px !important;
+  }
+  .filter-bar, .controls, .toolbar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+  }
+  .portal-hub-bar__links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .portal-hub-bar__links a {
+    justify-content: center;
+    font-size: 12px;
+    padding: 8px 6px;
+  }
+}
+
+</style>
+</head>
+<body>
+  <div class="pr-bar">※当サイトはアフィリエイト広告（PR）および成果報酬型プログラムを利用しています。</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">NS</span>
+        <span>NISA資産設計ラボ</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">メニュー</button>
+      <nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
+        <a href="index.html">ホーム</a>
+        <a href="nisa-simulator.html">新NISA複利</a>
+        <a href="dividend-simulator.html">高配当株</a>
+        <a href="furusato-simulator.html">ふるさと納税</a>
+        <a href="fire-simulator.html" class="active">サイドFIRE</a>
+        <a href="compare-brokers.html">証券口座比較</a>
+        <a href="compare-furusato.html">ふるさと納税比較</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb container" aria-label="パンくずリスト">
+    <a href="index.html">ホーム</a><span>&gt;</span><strong>サイドFIRE・資産寿命シミュレーター</strong>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>サイドFIRE・資産寿命シミュレーター（4%ルール対応）</h1>
+      <p>目標生活費とサイド収入から必要資産・達成年数を算出。4%ルールに基づく取り崩し後の資産残高推移をグラフで検証できます。</p>
+    </div>
+  </section>
+
+  <main class="container" id="sim-fire">
+    <section class="sim-layout">
+      <div class="sim-inputs">
+        <h2 style="margin:0 0 16px;font-size:1.05rem;color:#0f2a4a;">サイドFIRE設計条件</h2>
+        <div class="input-group">
+          <div class="input-header">
+            <label for="fire-expense-num">目標の月間生活費</label>
+            <div class="input-number-wrap">
+              <input id="fire-expense-num" type="number" min="10" max="60" step="1" value="25">
+              <span class="input-unit">万円</span>
+            </div>
+          </div>
+          <input id="fire-expense" type="range" min="10" max="60" step="1" value="25" aria-label="目標月間生活費">
+        </div>
+
+        <div class="input-group">
+          <div class="input-header">
+            <label for="fire-side-num">サイドFIRE後の月間労働収入</label>
+            <div class="input-number-wrap">
+              <input id="fire-side-num" type="number" min="0" max="30" step="1" value="10">
+              <span class="input-unit">万円</span>
+            </div>
+          </div>
+          <input id="fire-side" type="range" min="0" max="30" step="1" value="10" aria-label="サイド収入">
+          <p class="input-hint">※0万円にすると「完全FIRE」の条件になります。</p>
+        </div>
+
+        <div class="input-group">
+          <div class="input-header">
+            <label for="fire-current-num">現在の金融資産</label>
+            <div class="input-number-wrap">
+              <input id="fire-current-num" type="number" min="0" max="10000" step="50" value="500">
+              <span class="input-unit">万円</span>
+            </div>
+          </div>
+          <input id="fire-current" type="range" min="0" max="10000" step="50" value="500" aria-label="現在金融資産">
+        </div>
+
+        <div class="input-group">
+          <div class="input-header">
+            <label for="fire-save-num">毎月の積立投資額</label>
+            <div class="input-number-wrap">
+              <input id="fire-save-num" type="number" min="0" max="30" step="1" value="10">
+              <span class="input-unit">万円</span>
+            </div>
+          </div>
+          <input id="fire-save" type="range" min="0" max="30" step="1" value="10" aria-label="毎月積立額">
+        </div>
+
+        <div class="input-group">
+          <div class="input-header">
+            <label for="fire-acc-rate-num">積立期の想定年利回り</label>
+            <div class="input-number-wrap">
+              <input id="fire-acc-rate-num" type="number" min="1" max="10" step="0.5" value="5.0">
+              <span class="input-unit">%</span>
+            </div>
+          </div>
+          <input id="fire-acc-rate" type="range" min="1" max="10" step="0.5" value="5.0" aria-label="積立期利回り">
+        </div>
+
+        <div class="input-group">
+          <div class="input-header">
+            <label for="fire-withdraw-num">年間取り崩し率（4%ルール）</label>
+            <div class="input-number-wrap">
+              <input id="fire-withdraw-num" type="number" min="2" max="6" step="0.5" value="4.0">
+              <span class="input-unit">%</span>
+            </div>
+          </div>
+          <input id="fire-withdraw" type="range" min="2" max="6" step="0.5" value="4.0" aria-label="取り崩し率">
+        </div>
+
+        <div class="input-group">
+          <div class="input-header">
+            <label for="fire-post-rate-num">取り崩し期の想定運用利回り</label>
+            <div class="input-number-wrap">
+              <input id="fire-post-rate-num" type="number" min="1" max="7" step="0.5" value="4.0">
+              <span class="input-unit">%</span>
+            </div>
+          </div>
+          <input id="fire-post-rate" type="range" min="1" max="7" step="0.5" value="4.0" aria-label="取り崩し期利回り">
+        </div>
+      </div>
+
+      <div class="sim-results">
+        <div class="kpi-grid">
+          <div class="kpi-box primary">
+            <div class="kpi-label">サイドFIRE必要資産額</div>
+            <div class="kpi-value" id="fire-out-target">-</div>
+            <div class="kpi-sub" id="fire-out-gap">-</div>
+          </div>
+          <div class="kpi-box accent">
+            <div class="kpi-label">達成までの予測年数</div>
+            <div class="kpi-value" id="fire-out-years">-</div>
+            <div class="kpi-sub" id="fire-out-fullfire">-</div>
+          </div>
+          <div class="kpi-box" style="grid-column:1 / -1;">
+            <div class="kpi-label">FIRE後の資産寿命（取り崩しシミュレーション）</div>
+            <div class="kpi-value" id="fire-out-lifespan">-</div>
+            <div class="kpi-sub">※取り崩し期利回りが取り崩し率以上の場合、理論上は資産を維持できます（インフレ・税金・相場変動は別途考慮が必要）。</div>
+          </div>
+        </div>
+
+        <div class="chart-box">
+          <div class="chart-header">
+            <span class="chart-title">FIRE達成後の資産残高推移（最大50年）</span>
+          </div>
+          <div id="fire-chart" class="chart-svg-wrap"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-label="おすすめサービス">
+      <div class="cta-section-head">
+        <h2>サイドFIRE実現を加速する口座開設・ライフプラン相談</h2>
+        <span class="pr-pill">PR・アフィリエイト広告</span>
+      </div>
+      <p class="section-lead">資産運用口座の最適化に加え、住宅費・保険・年金を含めたライフプラン表をプロのFPと無料作成することで実現性が大きく高まります。</p>
+      <div class="grid-2">
+        <article class="aff-card">
+      <div>
+        <span class="aff-badge">口座数No.1・総合力◎</span>
+        <h3>SBI証券</h3>
+        <p>国内株式・新NISA売買手数料0円。Vポイント・Ponta・dポイントなど選べるポイント投資とクレカ積立に対応。</p>
+        <ul class="aff-points"><li>新NISAの国内株・米国株・投資信託の売買手数料が無料</li><li>三井住友カード積立でVポイントが貯まる</li><li>米国株・高配当ETF・IPOの取扱数が業界トップ水準</li></ul>
+      </div>
+      <div>
+        <a class="btn btn-primary btn-block" href="https://example.com/aff/sbi" target="_blank" rel="nofollow sponsored noopener noreferrer">SBI証券で無料口座開設する</a>
+      </div>
+    </article>
+<article class="aff-card">
+      <div>
+        <span class="aff-badge">相談実績10万件超・何度でも無料</span>
+        <h3>マネーキャリア（無料FP相談）</h3>
+        <p>新NISAの配分設計・家計見直し・老後資金・住宅ローンまで、厳選されたFPへオンラインで何度でも無料相談可能。</p>
+        <ul class="aff-points"><li>累計申込10万件以上・満足度が高くオンライン完結で相談可能</li><li>特定の金融商品に偏らない中立的なライフプラン表を作成</li><li>事前アンケートで悩みや希望に合うFPをマッチング</li></ul>
+      </div>
+      <div>
+        <a class="btn btn-primary btn-block" href="https://example.com/aff/moneycareer" target="_blank" rel="nofollow sponsored noopener noreferrer">無料でFPに資産設計を相談する</a>
+      </div>
+    </article>
+      </div>
+    </section>
+
+    <section class="section" style="margin-top:32px;">
+      <h2 class="section-title">サイドFIREと4%ルールの基礎知識</h2>
+      <div class="faq-item">
+        <h3>Q. 4%ルールとは何ですか？</h3>
+        <p>米国のトリニティ大学の研究に由来する経験則で、運用資産の4%以内で年間生活費を取り崩せば、30年以上資産が枯渇しない確率が高いとされる指標です。日本での運用では税金や為替リスクを考慮し、3〜3.5%と保守的に見積もる設計も人気です。</p>
+      </div>
+      <div class="faq-item">
+        <h3>Q. サイドFIREが完全FIREより現実的な理由は？</h3>
+        <p>月25万円の生活費を完全FIRE（4%ルール）で賄うには7,500万円必要ですが、月10万円を副業や時短勤務で稼ぐサイドFIREなら必要資産は4,500万円まで下がり、達成年数を大幅に短縮できます。</p>
+      </div>
+    </section>
+    <div class="ad-slot" aria-label="スポンサーリンク">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5496197081816673" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+
+  </main>
+
+  <aside class="portal-hub-bar" aria-label="姉妹ツール・比較ラボ">
+  <p class="portal-hub-bar__title">関連無料ツール・比較ラボ（毎日自動更新）</p>
+  <div class="portal-hub-bar__links">
+    <a href="https://japan-dividend-lab.github.io/">日本株 高配当データ</a>
+    <a href="https://japan-dividend-lab.github.io/sim/">新NISA・配当試算</a>
+    <a href="https://japan-dividend-lab.github.io/ai/">AI・サーバー比較</a>
+    <a href="https://japan-dividend-lab.github.io/koteihi/">固定費カット診断</a>
+  </div>
+</aside>
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">NISA資産設計ラボ</p>
+          <p style="margin:0;color:#94a3b8;">新NISAの複利運用、高配当株の必要資金と手取り配当、ふるさと納税の控除上限額、サイドFIRE・資産寿命を無料で即時計算できる総合資産形成シミュレーター。</p>
+        </div>
+        <div>
+          <p class="footer-title">無料シミュレーター</p>
+          <ul class="footer-links">
+            <li><a href="nisa-simulator.html">新NISA 複利シミュレーター</a></li>
+            <li><a href="dividend-simulator.html">高配当株 必要資金シミュレーター</a></li>
+            <li><a href="furusato-simulator.html">ふるさと納税 上限額シミュレーター</a></li>
+            <li><a href="fire-simulator.html">サイドFIRE・資産寿命シミュレーター</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">比較・サイト情報</p>
+          <ul class="footer-links">
+            <li><a href="compare-brokers.html">新NISAおすすめ証券口座比較</a></li>
+            <li><a href="compare-furusato.html">ふるさと納税ポータル比較</a></li>
+            <li><a href="about.html">運営者情報</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="disclaimer.html">免責事項・PR表記</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NISA資産設計ラボ All Rights Reserved.</span>
+        <span>最終更新日: 2026-04-12</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/sim.js" defer></script>
+</body>
+</html>
