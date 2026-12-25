@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>生成AI 月額コスト＆API料金シミュレーター | AI＆クラウド比較ナビ</title>
+  <meta name="description" content="ChatGPT Plus・Claude Pro・Gemini Advanced・Cursor Proなどの生成AIサブスク月額合算と、APIトークン従量課金を為替レート連動で無料試算できるシミュレーター。">
+  <link rel="canonical" href="https://japan-dividend-lab.github.io/ai/ai-cost-calculator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="生成AI 月額コスト＆API料金シミュレーター | AI＆クラウド比較ナビ">
+  <meta property="og:description" content="ChatGPT Plus・Claude Pro・Gemini Advanced・Cursor Proなどの生成AIサブスク月額合算と、APIトークン従量課金を為替レート連動で無料試算できるシミュレーター。">
+  <meta property="og:url" content="https://japan-dividend-lab.github.io/ai/ai-cost-calculator.html">
+  <meta property="og:site_name" content="生成AI・VPS・レンタルサーバー 料金＆コスパ比較ラボ">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="assets/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5496197081816673" crossorigin="anonymous"></script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "生成AI・VPS・レンタルサーバー 料金＆コスパ比較ラボ", "alternateName": "AI＆クラウド比較ナビ", "url": "https://japan-dividend-lab.github.io/ai/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://japan-dividend-lab.github.io/ai/"}, {"@type": "ListItem", "position": 2, "name": "AI料金シミュレーター", "item": "https://japan-dividend-lab.github.io/ai/ai-cost-calculator.html"}]}]</script>
+  <script src="https://statics.8me.jp/a8link/a8linkmgr.js"></script>
+<script>
+a8linkmgr({
+  "config_id": "XxWwCrKxPvkNCCYGdCaD"
+});
+</script>
+<style id="mobile-opt-v1">
+/* === Mobile-First Responsive Optimization (All 4 Sites / 76 Pages) === */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+img, svg, canvas, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+.table-wrap, .table-scroll, .comparison-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+input[type="range"] {
+  min-height: 36px;
+  touch-action: pan-y;
+}
+.portal-hub-bar {
+  margin: 28px auto 16px;
+  padding: 14px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  max-width: 1120px;
+}
+.portal-hub-bar__title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+  margin: 0 0 10px;
+}
+.portal-hub-bar__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.portal-hub-bar__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 13px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f2a4a;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.portal-hub-bar__links a:hover {
+  background: #eff6ff;
+  border-color: #2563eb;
+}
+
+@media (max-width: 640px) {
+  input[type="text"], input[type="number"], input[type="email"], input[type="search"], select, textarea {
+    font-size: 16px !important;
+    min-height: 44px;
+  }
+  .container, .wrap, main, section {
+    padding-left: max(12px, env(safe-area-inset-left)) !important;
+    padding-right: max(12px, env(safe-area-inset-right)) !important;
+  }
+  header .header-inner, header .nav-wrap, .site-header .container {
+    gap: 8px !important;
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+  }
+  header nav, .site-nav, .nav-links {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    gap: 6px;
+    max-width: 100%;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+  header nav::-webkit-scrollbar, .site-nav::-webkit-scrollbar {
+    display: none;
+  }
+  header nav a, .site-nav a, .nav-links a {
+    white-space: nowrap;
+    min-height: 38px;
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px !important;
+    font-size: 13px !important;
+  }
+  h1, .hero h1 {
+    font-size: clamp(20px, 5.6vw, 26px) !important;
+    line-height: 1.35 !important;
+    word-break: break-word;
+  }
+  h2 {
+    font-size: clamp(17px, 4.8vw, 21px) !important;
+    line-height: 1.4 !important;
+  }
+  .grid, .cards, .card-grid, .aff-grid, .affiliate-grid, .sim-grid, .tool-grid, .kpi-grid, .stats-grid, .broker-grid {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+  .summary-cards, .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  .cta-btn, .btn-cta, .btn-primary, .aff-btn, a.btn, button.btn {
+    width: 100%;
+    min-height: 46px;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 15px !important;
+    padding: 12px 16px !important;
+  }
+  table {
+    font-size: 13px !important;
+  }
+  th, td {
+    padding: 8px 10px !important;
+    white-space: nowrap;
+  }
+  .table-wrap::before, .table-scroll::before {
+    content: "← 横にスクロールできます →";
+    display: block;
+    font-size: 11px;
+    color: #64748b;
+    margin-bottom: 4px;
+    text-align: right;
+  }
+  .card, .panel, .sim-box, .result-box, .aff-card {
+    padding: 14px !important;
+    border-radius: 10px !important;
+  }
+  .filter-bar, .controls, .toolbar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+  }
+  .portal-hub-bar__links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .portal-hub-bar__links a {
+    justify-content: center;
+    font-size: 12px;
+    padding: 8px 6px;
+  }
+}
+
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <span class="logo-mark">AI</span>
+        <span>AI＆クラウド比較ナビ</span>
+      </a>
+      <nav class="nav-desktop" aria-label="メインナビゲーション">
+        <a href="index.html">ホーム・診断</a><a href="ai-cost-calculator.html" class="active">AI料金シミュレーター</a><a href="compare-ai.html">生成AI比較</a><a href="compare-vps.html">VPS比較</a><a href="compare-server.html">レンタルサーバー比較</a><a href="compare-ai-school.html">AIスクール比較</a><a href="guide-ai-automation.html">AI副業ロードマップ</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMobile">
+        メニュー ☰
+      </button>
+    </div>
+    <nav id="navMobile" class="nav-mobile" aria-label="モバイルナビゲーション">
+      <a href="index.html">ホーム・診断</a><a href="ai-cost-calculator.html" class="active">AI料金シミュレーター</a><a href="compare-ai.html">生成AI比較</a><a href="compare-vps.html">VPS比較</a><a href="compare-server.html">レンタルサーバー比較</a><a href="compare-ai-school.html">AIスクール比較</a><a href="guide-ai-automation.html">AI副業ロードマップ</a>
+    </nav>
+  </header>
+
+  
+        <div class="pr-banner" role="note">
+          <div class="container pr-banner-inner">
+            <div><span class="pr-tag">PR</span>本ページはアフィリエイト広告（プロモーション）を含みます。</div>
+            <div><a href="disclaimer.html">広告表記・免責事項について</a></div>
+          </div>
+        </div>
+        
+  
+  
+        <nav class="breadcrumb container" aria-label="パンくずリスト">
+          <a href="index.html">ホーム</a>
+          <span>/</span>
+          <span aria-current="page">AI料金シミュレーター</span>
+        </nav>
+        
+
+  <main class="container">
+    
+    <h1>生成AI 月額コスト＆API料金シミュレーター</h1>
+    <p>「ChatGPT・Claude・Gemini・Cursorを複数契約していたら毎月いくら払っているのか？」「定額$20プランとAPI従量課金はどちらが安いのか？」を為替レート連動で即座に試算できる無料ツールです。</p>
+
+    <section>
+      <h2>1. 為替レート設定（USD → JPY）</h2>
+      <div class="tool-panel" style="padding:18px 22px;">
+        <div class="input-row">
+          <label for="fxRateInput" class="form-label" style="margin:0;">想定為替レート（1ドルあたり）：</label>
+          <input type="range" id="fxRateSlider" min="120" max="180" step="1" value="150" aria-label="為替レートスライダー">
+          <input type="number" id="fxRateInput" min="100" max="220" step="1" value="150" style="width:92px;"> <strong>円 / USD</strong>
+        </div>
+        <p style="font-size:0.84rem;color:var(--text-light);margin:8px 0 0;">※スライダーを動かすと、下のサブスク合計とAPI料金が同時に再計算されます。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. 生成AI サブスクリプション月額合算ツール</h2>
+      <div class="tool-panel" id="aiSubCalculator">
+        <span class="form-label">契約中・検討中のプランにチェックを入れてください：</span>
+        <div class="option-grid">
+          <label class="choice-card selected">
+            <input type="checkbox" name="ai_plan" data-currency="USD" data-price="20" checked>
+            <span><span class="choice-title">ChatGPT Plus</span><span class="choice-sub">$20 / 月（汎用・調査・画像）</span></span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" name="ai_plan" data-currency="USD" data-price="200">
+            <span><span class="choice-title">ChatGPT Pro</span><span class="choice-sub">$200 / 月（ヘビーユーザー向け）</span></span>
+          </label>
+          <label class="choice-card selected">
+            <input type="checkbox" name="ai_plan" data-currency="USD" data-price="20" checked>
+            <span><span class="choice-title">Claude Pro</span><span class="choice-sub">$20 / 月（日本語執筆・コード）</span></span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" name="ai_plan" data-currency="USD" data-price="100">
+            <span><span class="choice-title">Claude Max</span><span class="choice-sub">$100 / 月（大容量利用向け）</span></span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" name="ai_plan" data-currency="JPY" data-price="2900">
+            <span><span class="choice-title">Gemini Advanced</span><span class="choice-sub">¥2,900 / 月（Google 2TB付）</span></span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" name="ai_plan" data-currency="USD" data-price="20">
+            <span><span class="choice-title">Cursor Pro</span><span class="choice-sub">$20 / 月（AIエディタ）</span></span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" name="ai_plan" data-currency="USD" data-price="10">
+            <span><span class="choice-title">GitHub Copilot Pro</span><span class="choice-sub">$10 / 月（コード補完）</span></span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" name="ai_plan" data-currency="USD" data-price="20">
+            <span><span class="choice-title">Perplexity Pro</span><span class="choice-sub">$20 / 月（AI検索特化）</span></span>
+          </label>
+          <label class="choice-card">
+            <input type="checkbox" name="ai_plan" data-currency="USD" data-price="10">
+            <span><span class="choice-title">Midjourney Basic</span><span class="choice-sub">$10 / 月（画像生成）</span></span>
+          </label>
+        </div>
+
+        <div class="result-box" aria-live="polite">
+          <div class="result-grid">
+            <div class="metric-card">
+              <div class="metric-label">月額合計（税込目安）</div>
+              <div class="metric-value" id="subMonthlyJpy">¥6,000</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">年間コスト合計</div>
+              <div class="metric-value" id="subYearlyJpy">¥72,000</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">1日あたりコスト</div>
+              <div class="metric-value green" id="subDailyJpy">¥200</div>
+            </div>
+          </div>
+          <p id="subUsdBreakdown" style="font-size:0.86rem;color:var(--text-light);text-align:center;margin-bottom:12px;"></p>
+          <div class="advice-box" id="subAdvice"></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. APIトークン単価・月額料金シミュレーター</h2>
+      <p>定額サブスク（$20/月）の代わりにAPI従量課金を使った場合の月額コストを試算します。日本語は目安として<strong>1文字 ≒ 1.2〜1.5トークン</strong>です。</p>
+      <div class="tool-panel">
+        <div class="preset-row">
+          <span style="font-size:0.85rem;font-weight:700;align-self:center;">利用プリセット：</span>
+          <button type="button" class="preset-btn" data-api-preset="light">ライト利用（入力50万 / 出力20万）</button>
+          <button type="button" class="preset-btn" data-api-preset="blog">副業ブログ量産（入力300万 / 出力150万）</button>
+          <button type="button" class="preset-btn" data-api-preset="bot">24時間Bot運用（入力1000万 / 出力300万）</button>
+        </div>
+
+        <div class="grid-3">
+          <div class="form-group">
+            <label for="apiModelSelect" class="form-label">利用APIモデル</label>
+            <select id="apiModelSelect" style="width:100%;">
+              <option value="gpt4o_mini">GPT-4o mini（超低コスト）</option>
+              <option value="gemini_flash">Gemini 2.5 Flash（高速・格安）</option>
+              <option value="claude_haiku">Claude 3.5 Haiku（軽量・自然）</option>
+              <option value="gpt4o">GPT-4o（バランス型）</option>
+              <option value="gemini_pro">Gemini 2.5 Pro（長文・推論）</option>
+              <option value="claude_sonnet">Claude 3.7 Sonnet（最高峰コード/文章）</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="apiInputTokens" class="form-label">月間 入力トークン数（万）</label>
+            <input type="number" id="apiInputTokens" min="0" step="10" value="300" style="width:100%;">
+          </div>
+          <div class="form-group">
+            <label for="apiOutputTokens" class="form-label">月間 出力トークン数（万）</label>
+            <input type="number" id="apiOutputTokens" min="0" step="10" value="150" style="width:100%;">
+          </div>
+        </div>
+        <p id="apiModelRateText" style="font-size:0.84rem;color:var(--text-light);margin-bottom:14px;"></p>
+
+        <div class="result-box" aria-live="polite">
+          <div class="result-grid">
+            <div class="metric-card">
+              <div class="metric-label">API月額目安（円）</div>
+              <div class="metric-value green" id="apiMonthlyJpy">¥203</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">API月額目安（ドル）</div>
+              <div class="metric-value" id="apiMonthlyUsd">$1.35</div>
+            </div>
+          </div>
+          <div class="advice-box" id="apiCompareFlat"></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>コストを最適化したら、次は「収益を生む基盤」へ</h2>
+      <p>API従量課金（月数百円〜）と軽量VPS（月600〜800円台）を組み合わせれば、月額2,000円未満で24時間稼働のAI自動化ツールやブログ更新基盤を構築できます。</p>
+      <div class="grid-2">
+        
+    <div class="aff-box">
+      <div class="aff-box-header">
+        <div>
+          <span class="badge badge-indigo">初期費用無料・時間課金対応</span>
+          <h3 class="aff-box-title">ConoHa VPS</h3>
+        </div>
+        <div class="aff-price">月額678円〜（まとめトク利用時）</div>
+      </div>
+      <p>API連携スクリプトや自動投稿・情報収集Botを24時間動かすなら、初期費用無料のConoHa VPSが手軽です。</p>
+      <ul class="aff-points"><li>初期費用無料・月額678円〜でPython/APIを常時稼働</li><li>Dockerテンプレートですぐ自動化環境を構築</li><li>API従量課金との組み合わせで固定費を最小化</li></ul>
+      <a class="btn btn-accent" href="https://www.conoha.jp/vps/?ref=affiliate-placeholder-conoha-vps" target="_blank" rel="sponsored noopener noreferrer">ConoHa VPS公式サイトを見る →</a>
+      <div class="aff-note">※PR：Docker/Python/AIテンプレート豊富・最短25秒で構築</div>
+    </div>
+    
+        
+    <div class="aff-box">
+      <div class="aff-box-header">
+        <div>
+          <span class="badge badge-indigo">リスキリング補助金 最大70%OFF対象</span>
+          <h3 class="aff-box-title">DMM 生成AI CAMP / 侍エンジニア（無料相談）</h3>
+        </div>
+        <div class="aff-price">実質負担 約6万円台〜（補助金適用時）</div>
+      </div>
+      <p>APIやプロンプト設計を仕事・副業の武器にしたい方は、補助金対象の確認だけでも無料相談で受けておくと安心です。</p>
+      <ul class="aff-points"><li>API活用・業務自動化をプロ講師から体系的に習得</li><li>国のリスキリング補助金で最大70%キャッシュバック</li><li>独学の挫折を防ぎ、最短で副業・業務効率化へ</li></ul>
+      <a class="btn btn-accent" href="https://generative-ai.web-camp.io/?ref=affiliate-placeholder-ai-school" target="_blank" rel="sponsored noopener noreferrer">無料カウンセリング・補助金対象を確認する →</a>
+      <div class="aff-note">※PR：実務直結のプロンプト設計・業務自動化をプロ講師が伴走支援</div>
+    </div>
+    
+      </div>
+    </section>
+    
+  </main>
+
+  <aside class="portal-hub-bar" aria-label="姉妹ツール・比較ラボ">
+  <p class="portal-hub-bar__title">関連無料ツール・比較ラボ（毎日自動更新）</p>
+  <div class="portal-hub-bar__links">
+    <a href="https://japan-dividend-lab.github.io/">日本株 高配当データ</a>
+    <a href="https://japan-dividend-lab.github.io/sim/">新NISA・配当試算</a>
+    <a href="https://japan-dividend-lab.github.io/ai/">AI・サーバー比較</a>
+    <a href="https://japan-dividend-lab.github.io/koteihi/">固定費カット診断</a>
+  </div>
+</aside>
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>生成AI・VPS・レンタルサーバー 料金＆コスパ比較ラボ</h4>
+          <p style="margin-bottom:8px;">生成AI・VPS・レンタルサーバー・AIスクールの料金とコスパを徹底比較。生成AIの月額・APIコスト試算や、VPS・レンタルサーバー・AIスクールの客観的なスペック比較を通じて、ムダのない投資判断をサポートします。</p>
+          <p style="font-size:0.82rem;color:#94a3b8;">最終更新日：2026-11-29</p>
+        </div>
+        <div>
+          <h4>比較・ツール</h4>
+          <ul>
+            <li><a href="ai-cost-calculator.html">AI月額・API料金シミュレーター</a></li>
+            <li><a href="compare-ai.html">主要生成AI（有料プラン）比較</a></li>
+            <li><a href="compare-vps.html">AI開発・Bot向けVPS比較</a></li>
+            <li><a href="compare-server.html">副業ブログ向けサーバー比較</a></li>
+            <li><a href="compare-ai-school.html">生成AIスクール・補助金計算</a></li>
+            <li><a href="guide-ai-automation.html">AI×自動化 副業ロードマップ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>サイト情報</h4>
+          <ul>
+            <li><a href="about.html">運営者情報</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="disclaimer.html">免責事項・PR表記</a></li>
+            <li><a href="sitemap.xml">サイトマップ（XML）</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 AI＆クラウド比較ナビ 編集部. All rights reserved.</div>
+        <div>※当サイトはアフィリエイト広告（PR）を利用しています。</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>window.SITE_AFFILIATES = {"xserver": {"name": "エックスサーバー", "category": "rental_server", "url": "https://www.xserver.ne.jp/?ref=affiliate-placeholder-xserver", "cta_text": "エックスサーバー公式サイトを見る", "badge": "国内シェアNo.1・安定性重視", "price_label": "月額990円〜（キャンペーン時さらにお得）", "note": "独自ドメイン永久無料・WordPressクイックスタート対応"}, "conoha_wing": {"name": "ConoHa WING", "category": "rental_server", "url": "https://www.conoha.jp/wing/?ref=affiliate-placeholder-conoha-wing", "cta_text": "ConoHa WING公式サイトを見る", "badge": "国内最速クラス・初期費用無料", "price_label": "月額660円〜（WINGパック長期契約時）", "note": "独自ドメイン最大2個永久無料・管理画面が初心者向け"}, "conoha_vps": {"name": "ConoHa VPS", "category": "vps", "url": "https://www.conoha.jp/vps/?ref=affiliate-placeholder-conoha-vps", "cta_text": "ConoHa VPS公式サイトを見る", "badge": "初期費用無料・時間課金対応", "price_label": "月額678円〜（まとめトク利用時）", "note": "Docker/Python/AIテンプレート豊富・最短25秒で構築"}, "xserver_vps": {"name": "Xserver VPS", "category": "vps", "url": "https://vps.xserver.ne.jp/?ref=affiliate-placeholder-xserver-vps", "cta_text": "Xserver VPS公式サイトを見る", "badge": "高スペック・NVMe SSD標準搭載", "price_label": "月額830円〜（2GBメモリ・3コア）", "note": "圧倒的CPU性能と安定稼働・自動売買やBot運用に最適"}, "sakura_vps": {"name": "さくらのVPS", "category": "vps", "url": "https://vps.sakura.ad.jp/?ref=affiliate-placeholder-sakura-vps", "cta_text": "さくらのVPS公式サイトを見る", "badge": "老舗の信頼性・2週間無料お試し", "price_label": "月額643円〜（石狩リージョン等）", "note": "パケットフィルタ標準・開発者から長年支持される安定基盤"}, "ai_school": {"name": "DMM 生成AI CAMP / 侍エンジニア（無料相談）", "category": "ai_school", "url": "https://generative-ai.web-camp.io/?ref=affiliate-placeholder-ai-school", "cta_text": "無料カウンセリング・補助金対象を確認する", "badge": "リスキリング補助金 最大70%OFF対象", "price_label": "実質負担 約6万円台〜（補助金適用時）", "note": "実務直結のプロンプト設計・業務自動化をプロ講師が伴走支援"}};</script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
